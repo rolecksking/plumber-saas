@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "plumber-saas"
+  },
+  "targets": {
+    "plumber-saas": {
+      "hosting": {
+        "plumber-saas": [
+          "plumber-saas"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
